@@ -1,0 +1,14 @@
+{
+  "sources": [
+    {
+      "type": "minecraft:single",
+      "resource": "odyssey:cappy/cappy_hat",
+      "sprite": "odyssey:cappy/cappy_hat"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "odyssey:cappy/whiteblobs",
+      "sprite": "odyssey:cappy/whiteblobs"
+    }
+  ]
+}

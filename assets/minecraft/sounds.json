@@ -1,0 +1,287 @@
+{
+  "custom.01__title_screen": {
+    "sounds": ["custom/01__title_screen"]
+  },
+  "custom.02__bonneton": {
+    "sounds": ["custom/02__bonneton"]
+  },
+  "custom.03__fossil_falls": {
+    "sounds": ["custom/03__fossil_falls"]
+  },
+  "custom.04__fossil_falls_8bit": {
+    "sounds": ["custom/04__fossil_falls_8bit"]
+  },
+  "custom.05__dinosaur_fossil_falls": {
+    "sounds": ["custom/05__dinosaur_fossil_falls"]
+  },
+  "custom.06__tostarena_ruins": {
+    "sounds": ["custom/06__tostarena_ruins"]
+  },
+  "custom.07__tostarena_ruins_8bit": {
+    "sounds": ["custom/07__tostarena_ruins_8bit"]
+  },
+  "custom.08__tostarena_night": {
+    "sounds": ["custom/08__tostarena_night"]
+  },
+  "custom.09__tostarena_night_8bit": {
+    "sounds": ["custom/09__tostarena_night_8bit"]
+  },
+  "custom.10__tostarena_town": {
+    "sounds": ["custom/10__tostarena_town"]
+  },
+  "custom.11__jaxi_tostarena": {
+    "sounds": ["custom/11__jaxi_tostarena"]
+  },
+  "custom.12__steam_gardens": {
+    "sounds": ["custom/12__steam_gardens"]
+  },
+  "custom.13__steam_gardens_8bit": {
+    "sounds": ["custom/13__steam_gardens_8bit"]
+  },
+  "custom.14__steam_gardens_sherm": {
+    "sounds": ["custom/14__steam_gardens_sherm"]
+  },
+  "custom.15__lake_lamode_1": {
+    "sounds": ["custom/15__lake_lamode_1"]
+  },
+  "custom.16__lake_lamode_1_8bit": {
+    "sounds": ["custom/16__lake_lamode_1_8bit"]
+  },
+  "custom.17__lake_lamode_2": {
+    "sounds": ["custom/17__lake_lamode_2"]
+  },
+  "custom.18__underwater_passage_lake_lamode": {
+    "sounds": ["custom/18__underwater_passage_lake_lamode"]
+  },
+  "custom.19__klepto_forgotten_isle": {
+    "sounds": ["custom/19__klepto_forgotten_isle"]
+  },
+  "custom.20__forgotten_isle": {
+    "sounds": ["custom/20__forgotten_isle"]
+  },
+  "custom.21__forgotten_isle_8bit": {
+    "sounds": ["custom/21__forgotten_isle_8bit"]
+  },
+  "custom.22__night_theme_1_new_donk_city": {
+    "sounds": ["custom/22__night_theme_1_new_donk_city"]
+  },
+  "custom.23__night_theme_2_new_donk_city": {
+    "sounds": ["custom/23__night_theme_2_new_donk_city"]
+  },
+  "custom.24__new_donk_city": {
+    "sounds": ["custom/24__new_donk_city"]
+  },
+  "custom.25__cafe_new_donk_city": {
+    "sounds": ["custom/25__cafe_new_donk_city"]
+  },
+  "custom.26__band_performance_new_donk_city": {
+    "sounds": ["custom/26__band_performance_new_donk_city"]
+  },
+  "custom.27__ndc_festival_jump_up_superstar": {
+    "sounds": ["custom/27__ndc_festival_jump_up_superstar"]
+  },
+  "custom.28__ndc_festival_japanese": {
+    "sounds": ["custom/28__ndc_festival_japanese"]
+  },
+  "custom.29__ndc_festival_8bit": {
+    "sounds": ["custom/29__ndc_festival_8bit"]
+  },
+  "custom.30__bubblaine": {
+    "sounds": ["custom/30__bubblaine"]
+  },
+  "custom.31__bubblaine_underwater": {
+    "sounds": ["custom/31__bubblaine_underwater"]
+  },
+  "custom.32__bubblaine_8bit": {
+    "sounds": ["custom/32__bubblaine_8bit"]
+  },
+  "custom.33__shiveria": {
+    "sounds": ["custom/33__shiveria"]
+  },
+  "custom.34__shiveria_race_course_entrance": {
+    "sounds": ["custom/34__shiveria_race_course_entrance"]
+  },
+  "custom.35__mount_volbono": {
+    "sounds": ["custom/35__mount_volbono"]
+  },
+  "custom.36__mount_volbono_8bit": {
+    "sounds": ["custom/36__mount_volbono_8bit"]
+  },
+  "custom.37__peronza_plaza_mount_volbono": {
+    "sounds": ["custom/37__peronza_plaza_mount_volbono"]
+  },
+  "custom.38__bowsers_castle": {
+    "sounds": ["custom/38__bowsers_castle"]
+  },
+  "custom.39__bowsers_castle_8bit": {
+    "sounds": ["custom/39__bowsers_castle_8bit"]
+  },
+  "custom.40__bowsers_castle_2": {
+    "sounds": ["custom/40__bowsers_castle_2"]
+  },
+  "custom.41__honeylune_ridge": {
+    "sounds": ["custom/41__honeylune_ridge"]
+  },
+  "custom.42__honeylune_ridge_8bit": {
+    "sounds": ["custom/42__honeylune_ridge_8bit"]
+  },
+  "custom.43__honeylune_ridge_caves": {
+    "sounds": ["custom/43__honeylune_ridge_caves"]
+  },
+  "custom.44__wedding_hall_honeylune_ridge": {
+    "sounds": ["custom/44__wedding_hall_honeylune_ridge"]
+  },
+  "custom.45__honeylune_ridge_collapse": {
+    "sounds": ["custom/45__honeylune_ridge_collapse"]
+  },
+  "custom.46__honeylune_ridge_collapse_8bit": {
+    "sounds": ["custom/46__honeylune_ridge_collapse_8bit"]
+  },
+  "custom.47__break_free_lead_the_way_honeylune_ridge_escape": {
+    "sounds": ["custom/47__break_free_lead_the_way_honeylune_ridge_escape"]
+  },
+  "custom.48__honeylune_ridge_escape_8bit": {
+    "sounds": ["custom/48__honeylune_ridge_escape_8bit"]
+  },
+  "custom.49__peachs_castle": {
+    "sounds": ["custom/49__peachs_castle"]
+  },
+  "custom.50__broodals_battle": {
+    "sounds": ["custom/50__broodals_battle"]
+  },
+  "custom.51__madame_broode_battle": {
+    "sounds": ["custom/51__madame_broode_battle"]
+  },
+  "custom.52__knucklotec_battle": {
+    "sounds": ["custom/52__knucklotec_battle"]
+  },
+  "custom.53__torkdrift_battle": {
+    "sounds": ["custom/53__torkdrift_battle"]
+  },
+  "custom.54__mechariggler_battle": {
+    "sounds": ["custom/54__mechariggler_battle"]
+  },
+  "custom.55__mechawiggler_battle": {
+    "sounds": ["custom/55__mechawiggler_battle"]
+  },
+  "custom.56__mollusquelanceur_battle": {
+    "sounds": ["custom/56__mollusquelanceur_battle"]
+  },
+  "custom.57__mollusquelanceur_battle_8bit": {
+    "sounds": ["custom/57__mollusquelanceur_battle_8bit"]
+  },
+  "custom.58__cookatiel_battle": {
+    "sounds": ["custom/58__cookatiel_battle"]
+  },
+  "custom.59__ruined_dragon_battle": {
+    "sounds": ["custom/59__ruined_dragon_battle"]
+  },
+  "custom.60__robobrood_battle": {
+    "sounds": ["custom/60__robobrood_battle"]
+  },
+  "custom.61__bowser_battle": {
+    "sounds": ["custom/61__bowser_battle"]
+  },
+  "custom.62__final_bowser_battle": {
+    "sounds": ["custom/62__final_bowser_battle"]
+  },
+  "custom.63__run_jump_throw_1": {
+    "sounds": ["custom/63__run_jump_throw_1"]
+  },
+  "custom.64__run_jump_throw_2": {
+    "sounds": ["custom/64__run_jump_throw_2"]
+  },
+  "custom.65__run_jump_throw_2_8bit": {
+    "sounds": ["custom/65__run_jump_throw_2_8bit"]
+  },
+  "custom.66__subterranean_1": {
+    "sounds": ["custom/66__subterranean_1"]
+  },
+  "custom.67__subterranean_1_8bit": {
+    "sounds": ["custom/67__subterranean_1_8bit"]
+  },
+  "custom.68__subterranean_2": {
+    "sounds": ["custom/68__subterranean_2"]
+  },
+  "custom.69__caves": {
+    "sounds": ["custom/69__caves"]
+  },
+  "custom.70__ice": {
+    "sounds": ["custom/70__ice"]
+  },
+  "custom.71__another_world": {
+    "sounds": ["custom/71__another_world"]
+  },
+  "custom.72__ruins": {
+    "sounds": ["custom/72__ruins"]
+  },
+  "custom.73__ruins_8bit": {
+    "sounds": ["custom/73__ruins_8bit"]
+  },
+  "custom.74__projection_room_above_ground": {
+    "sounds": ["custom/74__projection_room_above_ground"]
+  },
+  "custom.75__projection_room_underground": {
+    "sounds": ["custom/75__projection_room_underground"]
+  },
+  "custom.76__above_the_clouds": {
+    "sounds": ["custom/76__above_the_clouds"]
+  },
+  "custom.77__toad_brigade_member": {
+    "sounds": ["custom/77__toad_brigade_member"]
+  },
+  "custom.78__to_the_next_kingdom_kingdom_select": {
+    "sounds": ["custom/78__to_the_next_kingdom_kingdom_select"]
+  },
+  "custom.79__crazy_cap_shop": {
+    "sounds": ["custom/79__crazy_cap_shop"]
+  },
+  "custom.80__race": {
+    "sounds": ["custom/80__race"]
+  },
+  "custom.81__rc_car": {
+    "sounds": ["custom/81__rc_car"]
+  },
+  "custom.82__spinning_slots": {
+    "sounds": ["custom/82__spinning_slots"]
+  },
+  "custom.83__climactic_duel": {
+    "sounds": ["custom/83__climactic_duel"]
+  },
+  "custom.84__staff__credits": {
+    "sounds": ["custom/84__staff__credits"]
+  },
+  "custom.85__coin": {
+    "sounds": ["custom/85__coin"]
+  },
+  "custom.86__got_moon": {
+    "sounds": ["custom/86__got_moon"]
+  },
+  "custom.87__got_moon_8_bit": {
+    "sounds": ["custom/87__got_moon_8_bit"]
+  },
+  "custom.88__globus__theme": {
+    "sounds": ["custom/88__globus__theme"]
+  },
+  "custom.89__huebi_nie_allein": {
+    "sounds": ["custom/89__huebi-nie-allein"]
+  },
+  "custom.90__huebi_ue_anthem": {
+    "sounds": ["custom/90__huebi-ue-anthem"]
+  },
+  "custom.91__huebi_utopisch": {
+    "sounds": ["custom/91__huebi-utopisch"]
+  },
+  "custom.92__automotivo_magia_terrorifica": {
+    "sounds": ["custom/92__automotivo_magia_terrorifica"]
+  },
+  "custom.93__lilacoin": {
+    "sounds": ["custom/93__lilacoin"]
+  },
+  "custom.94__september": {
+    "sounds": ["custom/94__september"]
+  },
+  "custom.95__start_game": {
+    "sounds": ["custom/95__start_game"]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "cases": [
+              {
+        "when": "pipe",
+        "model": {
+          "type":"minecraft:model",
+          "model":"item/roehre"
+        }
+    },
+        {
+        "when": "pipe_front",
+        "model": {
+          "type":"minecraft:model",
+          "model":"item/roehre_front"
+        }
+    }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/stone_sword"
+    }
+  }
+}

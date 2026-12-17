@@ -1,0 +1,258 @@
+{
+  "capture": {
+    "sounds": [
+      {
+        "name": "odyssey:capture",
+        "stream": false
+      }
+    ]
+  },
+  "mario.jump": {
+    "sounds": [
+      {
+        "name": "odyssey:mario/wspvjump00",
+        "stream": false
+      },
+      {
+        "name": "odyssey:mario/wspvjump01",
+        "stream": false
+      },
+      {
+        "name": "odyssey:mario/wspvjump02",
+        "stream": false
+      },
+      {
+        "name": "odyssey:mario/wspvjump04",
+        "stream": false
+      },
+      {
+        "name": "odyssey:mario/wspvjump06",
+        "stream": false
+      },
+      {
+        "name": "odyssey:mario/wspvjump08",
+        "stream": false
+      },
+      {
+        "name": "odyssey:mario/wspvjump10",
+        "stream": false
+      },
+      {
+        "name": "odyssey:mario/wspvjump11",
+        "stream": false
+      }
+    ]
+  },
+  "mario.jump_high": {
+    "sounds": [
+      {
+        "name": "odyssey:mario/wspvjumphigh00",
+        "stream": false
+      },
+      {
+        "name": "odyssey:mario/wspvjumphigh01",
+        "stream": false
+      },
+      {
+        "name": "odyssey:mario/wspvjumphigh02",
+        "stream": false
+      }
+    ]
+  },
+  "mario.long_jump": {
+    "sounds": [
+      {
+        "name": "odyssey:mario/wspvjumpbroad",
+        "stream": false
+      }
+    ]
+  },
+  "mario.dive": {
+    "sounds": [
+      {
+        "name": "odyssey:mario/wspvheadslide00",
+        "stream": false
+      },
+      {
+        "name": "odyssey:mario/wspvheadslide01",
+        "stream": false
+      },
+      {
+        "name": "odyssey:mario/wspvheadslide02",
+        "stream": false
+      },
+      {
+        "name": "odyssey:mario/wspvheadslide03",
+        "stream": false
+      }
+    ]
+  },
+  "mario.throw": {
+    "sounds": [
+      {
+        "name": "odyssey:mario/wspvthrow",
+        "stream": false
+      }
+    ]
+  },
+  "mario.damage": {
+    "sounds": [
+      {
+        "name": "odyssey:mario/wspvdamage00",
+        "stream": false
+      },
+      {
+        "name": "odyssey:mario/wspvdamage01",
+        "stream": false
+      },
+      {
+        "name": "odyssey:mario/wspvdamage02",
+        "stream": false
+      },
+      {
+        "name": "odyssey:mario/wspvdamage03",
+        "stream": false
+      },
+      {
+        "name": "odyssey:mario/wspvdamage04",
+        "stream": false
+      }
+    ]
+  },
+  "mario.damage_fire": {
+    "sounds": [
+      {
+        "name": "odyssey:mario/wspvdamagefirerun00",
+        "stream": false
+      },
+      {
+        "name": "odyssey:mario/wspvdamagefirerun01",
+        "stream": false
+      },
+      {
+        "name": "odyssey:mario/wspvdamagefirerun02",
+        "stream": false
+      }
+    ]
+  },
+  "mario.damage_water": {
+    "sounds": [
+      {
+        "name": "odyssey:mario/wspvdamageinwater00",
+        "stream": false
+      },
+      {
+        "name": "odyssey:mario/wspvdamageinwater01",
+        "stream": false
+      },
+      {
+        "name": "odyssey:mario/wspvdamageinwater02",
+        "stream": false
+      }
+    ]
+  },
+  "mario.death": {
+    "sounds": [
+      {
+        "name": "odyssey:mario/wspvdamagelast00",
+        "stream": false
+      },
+      {
+        "name": "odyssey:mario/wspvdamagelast01",
+        "stream": false
+      },
+      {
+        "name": "odyssey:mario/wspvdamagelast02",
+        "stream": false
+      }
+    ]
+  },
+  "mario.death_water": {
+    "sounds": [
+      {
+        "name": "odyssey:mario/wspvdamagelastinwater00",
+        "stream": false
+      },
+      {
+        "name": "odyssey:mario/wspvdamagelastinwater01",
+        "stream": false
+      },
+      {
+        "name": "odyssey:mario/wspvdamagelastinwater02",
+        "stream": false
+      }
+    ]
+  },
+  "mario.death_poison": {
+    "sounds": [
+      {
+        "name": "odyssey:mario/wspvdamagelastpoison00",
+        "stream": false
+      },
+      {
+        "name": "odyssey:mario/wspvdamagelastpoison01",
+        "stream": false
+      },
+      {
+        "name": "odyssey:mario/wspvdamagelastpoison02",
+        "stream": false
+      },
+      {
+        "name": "odyssey:mario/wspvdamagelastpoison03",
+        "stream": false
+      }
+    ]
+  },
+  "mario.death_crushed": {
+    "sounds": [
+      {
+        "name": "odyssey:mario/wspvdamagelastcrushed",
+        "stream": false
+      }
+    ]
+  },
+  "mario.death_fall": {
+    "sounds": [
+      {
+        "name": "odyssey:mario/wspvdeadfall00",
+        "stream": false
+      }
+    ]
+  },
+  "mario.sleep": {
+    "sounds": [
+      {
+        "name": "odyssey:mario/wspvsleep00",
+        "stream": false
+      },
+      {
+        "name": "odyssey:mario/wspvsleep01",
+        "stream": false
+      },
+      {
+        "name": "odyssey:mario/wspvsleep02",
+        "stream": false
+      },
+      {
+        "name": "odyssey:mario/wspvsleep03",
+        "stream": false
+      },
+      {
+        "name": "odyssey:mario/wspvsleep04",
+        "stream": false
+      },
+      {
+        "name": "odyssey:mario/wspvsleep05",
+        "stream": false
+      },
+      {
+        "name": "odyssey:mario/wspvsleep06",
+        "stream": false
+      },
+      {
+        "name": "odyssey:mario/wspvsleep07",
+        "stream": false
+      }
+    ]
+  }
+}
